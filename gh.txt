@@ -1,0 +1,2 @@
+good now it is working , then what was the issue ? before? now  i am providing the part 2 . the folder is named p2 in wich there are files u have to understand them and when our websites last animation finisis then start the p2 form there
+and our song shouid stop.
